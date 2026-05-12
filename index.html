@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearts and History: US Migration - Jazmin Price</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; transition: opacity 0.4s ease; }
+        
+        body {
+            background-color: #fce4ec;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .slide-container {
+            display: none;
+            width: 1280px;
+            height: 720px;
+            background-color: #fff0f5;
+            border-radius: 40px;
+            border: 15px solid white;
+            box-shadow: 0 30px 70px rgba(216, 27, 96, 0.15);
+            position: relative;
+            padding: 60px 80px;
+            overflow: hidden;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .slide-container.active { display: flex; }
+
+        /* Typography */
+        h1 { font-family: 'Grand Hotel', cursive; font-size: 110px; color: #d81b60; line-height: 1; margin-bottom: 10px; text-shadow: 3px 3px white; }
+        .slide-title { font-family: 'Grand Hotel', cursive; font-size: 75px; color: #ad1457; border-bottom: 4px dashed #f8bbd0; margin-bottom: 30px; width: 100%; text-align: left; }
+        h3 { color: #880e4f; font-size: 28px; font-weight: 600; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
+        p, li { color: #4a148c; font-size: 21px; line-height: 1.6; margin-bottom: 15px; }
+        strong { color: #d81b60; }
+        .subtitle { font-size: 34px; color: #ff4081; font-weight: 300; }
+
+        /* Layouts */
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; }
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; }
+        .tile { background: white; border-radius: 30px; padding: 35px; border: 4px solid #fce4ec; height: 100%; }
+        
+        /* Nav */
+        .nav-dock { position: fixed; bottom: 30px; background: white; padding: 10px 40px; border-radius: 50px; display: flex; align-items: center; gap: 30px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); z-index: 1000; }
+        .nav-btn { background: #d81b60; color: white; border: none; width: 45px; height: 45px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+        .nav-btn:hover { background: #ad1457; transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container active" onclick="nextSlide()">
+        <div style="text-align: center; margin-top: 50px;">
+            <h1>Hearts and History</h1>
+            <p class="subtitle">A Comprehensive Analysis of US Migration & Equity</p>
+            <div style="margin-top: 60px; padding: 20px 40px; border: 3px solid #f8bbd0; display: inline-block; border-radius: 50px; background: white;">
+                <p style="margin:0; font-weight: 700; color: #ad1457; letter-spacing: 5px;">JAZMIN PRICE | CAPSTONE 2026</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Phase I: The "Old" Migration (1820-1860)</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="tile">
+                    <h3>The Irish Diaspora</h3>
+                    <p>Triggered by the <strong>Great Potato Famine</strong>. Unlike previous groups, the Irish were primarily Catholic and impoverished, settling in "shanty towns" and providing the manual labor for the Erie Canal and urban infrastructure.</p>
+                </div>
+                <div class="tile">
+                    <h3>German Political Refugees</h3>
+                    <p>The <strong>Revolutions of 1848</strong> pushed artisans and intellectuals to the US. They brought "Middle-Class" values, established the first kindergartens, and championed the abolitionist movement in the Midwest.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">The Friction of Arrival: Nativism</h2>
+        <div class="content-area">
+            <p>As the Catholic population swelled, the <strong>"Know-Nothing" Party</strong> (Order of the Star-Spangled Banner) emerged in 1849. They campaigned on:</p>
+            <ul style="margin-left: 40px;">
+                <li>• Restricting office-holding to native-born citizens.</li>
+                <li>• Extending the naturalization period from 5 to 21 years.</li>
+                <li>• Violent anti-Catholic rhetoric in cities like Philadelphia and Louisville.</li>
+            </ul>
+            <p style="margin-top: 20px; background: #fff; padding: 20px; border-radius: 20px; border-left: 8px solid #f06292; font-style: italic;">This established a recurring American pattern: the tension between economic need for labor and cultural anxiety over change.</p>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Phase II: The "New" Wave (1880-1924)</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div>
+                    <p>By 1890, the source of immigration shifted from Northern/Western Europe to <strong>Southern and Eastern Europe</strong> (Italy, Poland, Russia, Greece).</p>
+                    <p>These groups were largely Jewish or Orthodox/Catholic, escaping religious persecution (Pogroms) and extreme rural poverty.</p>
+                </div>
+                <div class="tile">
+                    <h3>The Urban Explosion</h3>
+                    <p>Immigrants fueled the <strong>Second Industrial Revolution</strong>. By 1900, 2/3 of the population in major cities were foreign-born or their children, creating vibrant ethnic enclaves like "Little Italy."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Closing the Golden Door</h2>
+        <div class="content-area">
+            <p>Rising "scientific" racism and eugenics led to strict restrictive laws:</p>
+            <div class="two-column">
+                <div class="tile" style="border-color: #f48fb1;">
+                    <strong>Chinese Exclusion Act (1882)</strong>
+                    <p>The first law to ban a specific ethnic group, citing that they "endangered the good order" of localities.</p>
+                </div>
+                <div class="tile" style="border-color: #f48fb1;">
+                    <strong>National Origins Act (1924)</strong>
+                    <p>Established a quota system that favored "Old" Europeans and virtually eliminated migration from Asia and Southern Europe.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">The Great Migration (1916-1970)</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="tile">
+                    <h3>Push Factors</h3>
+                    <p>The <strong>Jim Crow South</strong> offered only sharecropping, disenfranchisement, and racial terror (lynching). The boll weevil infestation also destroyed cotton crops, ending livelihoods.</p>
+                </div>
+                <div class="tile">
+                    <h3>Pull Factors</h3>
+                    <p>WWI created massive labor shortages in the North. Newspapers like the <em>Chicago Defender</em> urged Black Americans to seek "The Promised Land" for factory jobs and voting rights.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Equity through Culture</h2>
+        <div class="content-area">
+            <p>Internal migration led to the <strong>Harlem Renaissance</strong>. This wasn't just about music; it was a movement for <strong>Equity</strong> by:</p>
+            <ul style="margin-left: 40px; margin-top: 10px;">
+                <li>• Redefining the Black identity (The "New Negro").</li>
+                <li>• Using Art, Literature (Langston Hughes), and Jazz to demand civil rights.</li>
+                <li>• Creating economic centers like "Black Wall Street" in Tulsa.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Modern Mosaic: Hart-Celler Act (1965)</h2>
+        <div class="content-area">
+            <p>At the height of the Civil Rights Movement, the US abolished the 1924 Quotas. This changed the face of America by prioritizing:</p>
+            <div class="two-column" style="margin-top: 20px;">
+                <div class="tile">
+                    <h3>Family Reunification</h3>
+                    <p>Allowing US citizens to bring over relatives, leading to "chain migration" primarily from <strong>Latin America</strong>.</p>
+                </div>
+                <div class="tile">
+                    <h3>Skilled Labor</h3>
+                    <p>Attracting engineers and doctors, leading to a massive increase in <strong>Asian-American</strong> populations.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <h2 class="slide-title">Latinx Growth & The Bracero Program</h2>
+        <div class="content-area">
+            <p>Migration from Mexico and Central America was shaped by the <strong>Bracero Program (1942-1964)</strong>, which brought 4.6 million Mexican laborers to support US agriculture during and after WWII.</p>
+            <p style="margin-top: 20px;"><strong>Modern Equity Challenge:</strong> Navigating the balance between economic integration and legal status for millions of "Dreamers" today.</p>
+        </div>
+    </div>
+
+    <div class="slide-container" onclick="nextSlide()">
+        <div style="text-align: center;">
+            <h2 class="slide-title" style="text-align: center; border: none;">Conclusion: One Heart, Many Roots</h2>
+            <div class="tile" style="max-width: 900px; margin: auto; border: 6px solid #f8bbd0;">
+                <p style="font-size: 24px;">The history of US Migration is a cycle of <strong>Conflict and Contribution</strong>. From the Irish canals to the Silicon Valley tech boom, every group has fought for equity and, in doing so, reshaped the American definition of democracy. We are not just a nation of immigrants; we are a nation built by the <strong>courage to move.</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div style="text-align: center; margin-top: 100px;">
+            <h2 class="slide-title" style="text-align: center; border: none;">Any Questions?</h2>
+            <p class="subtitle">Thank you for your attention!</p>
+            <div style="margin-top: 40px; color: #ad1457; font-size: 60px;">❤</div>
+            <p style="margin-top: 40px; font-weight: 700; color: #ad1457; letter-spacing: 3px;">JAZMIN PRICE | US HISTORY CAPSTONE</p>
+        </div>
+    </div>
+
+    <div class="nav-dock">
+        <button class="nav-btn" onclick="prevSlide()"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="slide-info">SLIDE <span id="cur">1</span> / 11</div>
+        <button class="nav-btn" onclick="nextSlide()"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <script>
+        let current = 0;
+        const slides = document.querySelectorAll('.slide-container');
+        const display = document.getElementById('cur');
+
+        function show(n) {
+            slides.forEach(s => s.classList.remove('active'));
+            slides[n].classList.add('active');
+            display.innerText = n + 1;
+        }
+
+        function nextSlide() { if (current < slides.length - 1) { current++; show(current); } }
+        function prevSlide() { if (current > 0) { current--; show(current); } }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === "ArrowRight" || e.key === " ") nextSlide();
+            if (e.key === "ArrowLeft") prevSlide();
+        });
+    </script>
+</body>
+</html>
